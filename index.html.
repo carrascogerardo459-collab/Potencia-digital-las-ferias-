@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Potencia Digital Auteco | Las Ferias</title>
+<meta name="description" content="Encuentra tu próxima moto Auteco en Potencia Digital Las Ferias. Cotiza por WhatsApp y conoce nuestras opciones de financiación.">
+<style>
+:root{--red:#e32227;--yellow:#ffd21c;--black:#101010;--gray:#1d1d1d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--black);color:white;font-family:Arial,sans-serif;line-height:1.6}
+header{background:#080808;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:2px solid var(--red)}
+.logo{font-size:22px;font-weight:900;line-height:1.15}
+.logo span{color:var(--yellow)}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{padding:85px 7%;background:linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.5)),linear-gradient(135deg,#551010,#171717 65%);min-height:390px;display:flex;align-items:center}
+.hero h1{font-size:clamp(35px,6vw,60px);line-height:1.08;margin:0 0 15px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:19px;max-width:600px;color:#ddd}
+.btn{display:inline-block;background:var(--red);color:white;padding:13px 22px;text-decoration:none;font-weight:bold;border-radius:5px;margin:8px 8px 8px 0}
+.btn.yellow{background:var(--yellow);color:#111}
+section{padding:55px 7%}
+h2{font-size:30px;margin-top:0}
+.sub{color:#bbb}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
+.card{background:var(--gray);border:1px solid #383838;border-radius:9px;overflow:hidden;padding:22px}
+.card .bike{height:125px;display:grid;place-items:center;background:linear-gradient(135deg,#303030,#111);font-size:55px}
+.card h3{margin-bottom:5px}
+.price{display:inline-block;background:var(--yellow);color:#111;padding:7px 11px;font-size:20px;font-weight:900;border-radius:4px;margin:10px 0}
+.card p{color:#ccc;font-size:14px}
+.band{background:var(--red);text-align:center;padding:40px 7%}
+.band h2{margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+.step{background:#202020;padding:20px;border-radius:8px}
+.step strong{color:var(--yellow);font-size:22px}
+footer{background:#080808;text-align:center;padding:30px 7%;color:#bbb}
+footer strong{color:white}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#20c765;color:white;text-decoration:none;padding:14px 18px;border-radius:40px;font-weight:bold;box-shadow:0 3px 15px #0008;z-index:10}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">POTENCIA DIGITAL <span>AUTECO</span><br><small style="font-size:12px;letter-spacing:3px">LAS FERIAS · BOGOTÁ</small></div>
+  <nav>
+    <a href="#motos">Motos</a>
+    <a href="#financiacion">Financiación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+ <div>
+  <p style="color:#ffd21c;font-weight:bold;letter-spacing:3px">TU PRÓXIMA MOTO TE ESPERA</p>
+  <h1>¡ES MOMENTO DE<br><span>ESTRENAR MOTO!</span></h1>
+  <p>Conoce nuestras motos Auteco, pregunta por las opciones de financiación y recibe asesoría personalizada.</p>
+  <a class="btn yellow" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20motos%20Auteco">COTIZA POR WHATSAPP</a>
+  <a class="btn" href="#motos">VER MOTOS</a>
+ </div>
+</div>
+
+<section id="motos">
+ <h2>NUESTRO CATÁLOGO DE MOTOS</h2>
+ <p class="sub">Conoce algunos de nuestros modelos destacados. Consulta disponibilidad y condiciones con un asesor.</p>
+ <div class="cards">
+  <article class="card"><div class="bike">🏍️</div><h3>RAIDER 125 CARBURADA</h3><div class="price">$8.620.000</div><p>Una opción práctica para tu día a día.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Raider%20125%20carburada">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>RAIDER 125 FI</h3><div class="price">$9.570.000</div><p>Inyección electrónica y 2 modos de conducción.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Raider%20125%20FI">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>APACHE 160 FI ABS</h3><div class="price">$12.080.000</div><p>Inyección FI, 3 modos de conducción y frenos ABS.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Apache%20160%20FI%20ABS">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>APACHE 160 4V</h3><div class="price">$10.880.000</div><p>Versión carburada con frenos ABS.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Apache%20160%204V">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>APACHE 200 4V</h3><div class="price">$13.080.000</div><p>Versión carburada con frenos ABS.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Apache%20200%204V">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>APACHE 200 FI 4V</h3><div class="price">$14.980.000</div><p>Inyección FI, 3 modos de manejo y frenos ABS.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Apache%20200%20FI">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>BET 150 FI ABS</h3><div class="price">$13.580.000</div><p>Inyección electrónica, frenos ABS y GPS gratis según oferta.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20BET%20150">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>MRX 125</h3><div class="price">$10.070.000</div><p>Doble propósito, CBS y GPS gratis según oferta.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20MRX%20125">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>MRX 150</h3><div class="price">$10.880.000</div><p>Frenos CBS y GPS gratis según oferta.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20MRX%20150">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>ARIZONA 200 ABS</h3><div class="price">$13.130.000</div><p>GPS gratis, cúpula y hand savers según oferta.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20Arizona%20200">COTIZAR</a></article>
+  <article class="card"><div class="bike">🏍️</div><h3>MRX 200 ABS</h3><div class="price">$12.580.000</div><p>Frenos ABS y GPS gratis según oferta.</p><a class="btn" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20cotizar%20la%20MRX%20200">COTIZAR</a></article>
+ </div>
+ <p class="sub" style="font-size:12px;margin-top:20px">Precios informativos suministrados para este catálogo. Confirma disponibilidad, vigencia, matrícula, documentos y condiciones de cada promoción con el asesor antes de comprar.</p>
+</section>
+
+<div class="band">
+ <h2>¿QUIERES ESTRENAR Y NO SABES CÓMO?</h2>
+ <p>Te asesoramos para encontrar una alternativa de financiación de acuerdo con tu perfil.</p>
+ <a class="btn yellow" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20conocer%20las%20opciones%20de%20financiaci%C3%B3n">CONSULTAR FINANCIACIÓN</a>
+</div>
+
+<section id="financiacion">
+ <h2>TE ACOMPAÑAMOS EN EL PROCESO</h2>
+ <div class="steps">
+  <div class="step"><strong>01</strong><h3>Elige tu moto</h3><p>Cuéntanos qué modelo te interesa.</p></div>
+  <div class="step"><strong>02</strong><h3>Consulta opciones</h3><p>Revisamos contigo las alternativas disponibles.</p></div>
+  <div class="step"><strong>03</strong><h3>Recibe asesoría</h3><p>Te explicamos requisitos, cuotas y condiciones.</p></div>
+  <div class="step"><strong>04</strong><h3>¡Estrena!</h3><p>Te acompañamos en los pasos para recibir tu moto.</p></div>
+ </div>
+</section>
+
+<section id="contacto" style="background:#191919;text-align:center">
+ <h2>HABLEMOS DE TU PRÓXIMA MOTO</h2>
+ <p class="sub">POTENCIA DIGITAL AUTECO · LAS FERIAS · BOGOTÁ</p>
+ <p>Atención y cotizaciones por WhatsApp</p>
+ <h2 style="color:#ffd21c">316 254 8163</h2>
+ <a class="btn yellow" href="https://wa.me/573162548163?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Potencia%20Digital%20Auteco">ESCRÍBENOS AHORA</a>
+</section>
+</main>
+<footer>
+ <strong>POTENCIA DIGITAL AUTECO – LAS FERIAS</strong>
+ <p>Bogotá, Colombia · WhatsApp 316 254 8163</p>
+ <p style="font-size:12px">Precios y promociones sujetos a cambios y disponibilidad. Consulta condiciones con un asesor.</p>
+</footer>
+<a class="whatsapp" href="https://wa.me/573162548163?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20motos">WhatsApp</a>
+</body>
+</html>
